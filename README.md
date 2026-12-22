@@ -1,7 +1,9 @@
 # RECAP-CIM: phục hồi suy luận TinyML trên SRAM-CIM dễ mất dữ liệu
 
 **Trạng thái hiện hành: G8 — 23/10/2026.** Project nghiên cứu trên máy tính,
-bao gồm mô phỏng KWS/VWW INT8 và kiểm chứng các khối RTL. Người thực hiện chưa
+bao gồm mô phỏng KWS/VWW INT8 và kiểm chứng các khối RTL.
+**Cập nhật 22/12/2026 (G10):** đã có [một tile DW–PW hoàn chỉnh bằng RTL](02_Research/G10_deliverables.md),
+mô phỏng và place-and-route ECP5; chưa chạy trên board. Người thực hiện chưa
 có board, lab hoặc EDA thương mại. Năng lượng vẫn dùng hệ số giả định; chưa có
 số đo chip, full-network accelerator RTL hay kết luận đạt mục tiêu giảm 20%.
 
@@ -76,6 +78,8 @@ không phải toàn mạng hoặc formal proof.
 | `02_Research` | Deliverables, prior-art gaps, phạm vi bằng chứng |
 | `03_Architecture` | Đặc tả G2–G8 và hợp đồng lưu/khôi phục |
 | `04_RTL/g4`, `04_RTL/g8` | Controller/số học đã kiểm và publisher mới |
+| `04_RTL/g10` | Tile DW–PW tích hợp, tổng hợp được cho FPGA |
+| `04_RTL/*.v` | RTL cũ, không biên dịch được; chỉ để tham khảo |
 | `09_Simulation` | Integer kernels, models, runtime, tests |
 | `10_Experiments` | Protocol, runner, dữ liệu thô, freeze và audit |
 | `06_FPGA` | Lộ trình phần cứng; flow OOC tùy chọn chưa chạy |

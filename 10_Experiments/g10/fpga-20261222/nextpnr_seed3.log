@@ -1,0 +1,477 @@
+
+
+Info: Logic utilisation before packing:
+Info:     Total LUT4s:      3872/24288    15%
+Info:         logic LUTs:   2372/24288     9%
+Info:         carry LUTs:   1056/24288     4%
+Info:           RAM LUTs:    296/ 3036     9%
+Info:          RAMW LUTs:    148/ 6072     2%
+
+Info:      Total DFFs:      1431/24288     5%
+
+Info: Packing IOs..
+Info: Packing constants..
+Info: Packing carries...
+Info: Packing LUTs...
+Info: Packing LUT5-7s...
+Info: Packing FFs...
+Info:     729 FFs paired with LUTs.
+Info: Generating derived timing constraints...
+Info: Promoting globals...
+Info:     promoting clock net clk$TRELLIS_IO_IN to global network
+Info: Checksum: 0x4877b26c
+
+Info: Device utilisation:
+Info: 	          TRELLIS_IO:     118/    197    59%
+Info: 	                DCCA:       1/     56     1%
+Info: 	              DP16KD:       7/     56    12%
+Info: 	          MULT18X18D:       6/     28    21%
+Info: 	              ALU54B:       0/     14     0%
+Info: 	             EHXPLLL:       0/      2     0%
+Info: 	             EXTREFB:       0/      1     0%
+Info: 	                DCUA:       0/      1     0%
+Info: 	           PCSCLKDIV:       0/      2     0%
+Info: 	             IOLOGIC:       0/    128     0%
+Info: 	            SIOLOGIC:       0/     69     0%
+Info: 	                 GSR:       0/      1     0%
+Info: 	               JTAGG:       0/      1     0%
+Info: 	                OSCG:       0/      1     0%
+Info: 	               SEDGA:       0/      1     0%
+Info: 	                 DTR:       0/      1     0%
+Info: 	             USRMCLK:       0/      1     0%
+Info: 	             CLKDIVF:       0/      4     0%
+Info: 	           ECLKSYNCB:       0/     10     0%
+Info: 	             DLLDELD:       0/      8     0%
+Info: 	              DDRDLL:       0/      4     0%
+Info: 	             DQSBUFM:       0/      8     0%
+Info: 	     TRELLIS_ECLKBUF:       0/      8     0%
+Info: 	        ECLKBRIDGECS:       0/      2     0%
+Info: 	                DCSC:       0/      2     0%
+Info: 	          TRELLIS_FF:    1431/  24288     5%
+Info: 	        TRELLIS_COMB:    4108/  24288    16%
+Info: 	        TRELLIS_RAMW:      74/   3036     2%
+
+Info: Placed 0 cells based on constraints.
+Info: Creating initial analytic placement for 2951 cells, random placement wirelen = 211453.
+Info:     at initial placer iter 0, wirelen = 7656
+Info:     at initial placer iter 1, wirelen = 6219
+Info:     at initial placer iter 2, wirelen = 6252
+Info:     at initial placer iter 3, wirelen = 5920
+Info: Running main analytical placer, max placement attempts per cell = 4125628.
+Info:     at iteration #1, type ALL: wirelen solved = 5872, spread = 42526, legal = 45292; time = 0.14s
+Info:     at iteration #2, type ALL: wirelen solved = 8104, spread = 34169, legal = 37828; time = 0.13s
+Info:     at iteration #3, type ALL: wirelen solved = 10107, spread = 31531, legal = 34727; time = 0.13s
+Info:     at iteration #4, type ALL: wirelen solved = 11571, spread = 27976, legal = 31598; time = 0.14s
+Info:     at iteration #5, type ALL: wirelen solved = 12656, spread = 26605, legal = 30715; time = 0.13s
+Info:     at iteration #6, type ALL: wirelen solved = 13249, spread = 25675, legal = 28789; time = 0.13s
+Info:     at iteration #7, type ALL: wirelen solved = 13802, spread = 24921, legal = 28918; time = 0.13s
+Info:     at iteration #8, type ALL: wirelen solved = 14291, spread = 24956, legal = 27984; time = 0.15s
+Info:     at iteration #9, type ALL: wirelen solved = 15031, spread = 25401, legal = 29807; time = 0.14s
+Info:     at iteration #10, type ALL: wirelen solved = 15314, spread = 23633, legal = 28900; time = 0.13s
+Info:     at iteration #11, type ALL: wirelen solved = 15520, spread = 24573, legal = 28191; time = 0.12s
+Info:     at iteration #12, type ALL: wirelen solved = 15929, spread = 24164, legal = 28940; time = 0.17s
+Info:     at iteration #13, type ALL: wirelen solved = 16092, spread = 23841, legal = 27210; time = 0.13s
+Info:     at iteration #14, type ALL: wirelen solved = 16706, spread = 23120, legal = 27055; time = 0.12s
+Info:     at iteration #15, type ALL: wirelen solved = 16745, spread = 23693, legal = 28454; time = 0.12s
+Info:     at iteration #16, type ALL: wirelen solved = 17244, spread = 22972, legal = 27758; time = 0.12s
+Info:     at iteration #17, type ALL: wirelen solved = 17319, spread = 23577, legal = 27409; time = 0.13s
+Info:     at iteration #18, type ALL: wirelen solved = 17409, spread = 23236, legal = 27025; time = 0.13s
+Info:     at iteration #19, type ALL: wirelen solved = 17545, spread = 23231, legal = 27377; time = 0.11s
+Info:     at iteration #20, type ALL: wirelen solved = 17750, spread = 23933, legal = 29033; time = 0.12s
+Info:     at iteration #21, type ALL: wirelen solved = 18152, spread = 24385, legal = 29348; time = 0.10s
+Info:     at iteration #22, type ALL: wirelen solved = 18674, spread = 23905, legal = 27960; time = 0.12s
+Info:     at iteration #23, type ALL: wirelen solved = 18544, spread = 24099, legal = 28319; time = 0.11s
+Info: HeAP Placer Time: 4.84s
+Info:   of which solving equations: 2.62s
+Info:   of which spreading cells: 0.34s
+Info:   of which strict legalisation: 0.27s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 526, wirelen = 27025
+Info:   at iteration #5: temp = 0.000000, timing cost = 754, wirelen = 23734
+Info:   at iteration #9: temp = 0.000000, timing cost = 654, wirelen = 23217 
+Info: SA placement time 7.12s
+
+Info: Max frequency for clock '$glbnet$clk$TRELLIS_IO_IN': 66.23 MHz (PASS at 50.00 MHz)
+
+Info: Max delay <async>                           -> posedge $glbnet$clk$TRELLIS_IO_IN: 13.59 ns
+Info: Max delay posedge $glbnet$clk$TRELLIS_IO_IN -> <async>                          : 16.65 ns
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 7 endpoint(s)
+Info:          + represents [1,7) endpoint(s)
+Info: [  4902,   5619) |*+
+Info: [  5619,   6336) |****+
+Info: [  6336,   7053) |***+
+Info: [  7053,   7770) |*****+
+Info: [  7770,   8487) |**************+
+Info: [  8487,   9204) |***********+
+Info: [  9204,   9921) |*********************+
+Info: [  9921,  10638) |************************************************************ 
+Info: [ 10638,  11355) |*******************************************+
+Info: [ 11355,  12072) |***************************************************+
+Info: [ 12072,  12789) |*********************+
+Info: [ 12789,  13506) |******************+
+Info: [ 13506,  14223) |**********+
+Info: [ 14223,  14940) |************+
+Info: [ 14940,  15657) |**************************+
+Info: [ 15657,  16374) |***************+
+Info: [ 16374,  17091) |******************************+
+Info: [ 17091,  17808) |************************************+
+Info: [ 17808,  18525) |************************************+
+Info: [ 18525,  19242) |***********************+
+Info: Checksum: 0x8c7b06a8
+Info: Routing globals...
+Info:     routing clock net $glbnet$clk$TRELLIS_IO_IN using global 0
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 16725 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:       1000 |      192        807 |  192   807 |     15949|       0.86       0.86|
+Info:       2000 |      452       1547 |  260   740 |     15266|       0.46       1.32|
+Info:       3000 |      712       2287 |  260   740 |     14575|       0.59       1.91|
+Info:       4000 |      978       3021 |  266   734 |     13883|       0.56       2.47|
+Info:       5000 |     1339       3660 |  361   639 |     13314|       0.76       3.23|
+Info:       6000 |     1671       4328 |  332   668 |     12725|       0.63       3.86|
+Info:       7000 |     1986       5013 |  315   685 |     12135|       0.45       4.31|
+Info:       8000 |     2342       5657 |  356   644 |     11578|       0.63       4.94|
+Info:       9000 |     2697       6302 |  355   645 |     11030|       0.69       5.63|
+Info:      10000 |     2957       7042 |  260   740 |     10465|       0.47       6.10|
+Info:      11000 |     3261       7678 |  304   636 |      9825|       0.36       6.47|
+Info:      12000 |     3616       8255 |  355   577 |      9227|       0.56       7.03|
+Info:      13000 |     4050       8778 |  434   523 |      8740|       0.64       7.67|
+Info:      14000 |     4379       9417 |  329   639 |      8119|       0.43       8.11|
+Info:      15000 |     4689      10042 |  310   625 |      7490|       0.49       8.59|
+Info:      16000 |     4908      10782 |  219   740 |      6726|       0.43       9.02|
+Info:      17000 |     5130      11504 |  222   722 |      5978|       0.42       9.44|
+Info:      18000 |     5301      12239 |  171   735 |      5169|       0.35       9.79|
+Info:      19000 |     5481      12973 |  180   734 |      4386|       0.48      10.27|
+Info:      20000 |     5588      13754 |  107   781 |      3508|       0.34      10.61|
+Info:      21000 |     5726      14548 |  138   794 |      2666|       0.48      11.10|
+Info:      22000 |     5826      15398 |  100   850 |      1803|       0.65      11.75|
+Info:      23000 |     5855      16299 |   29   901 |       840|       0.53      12.29|
+Info:      23922 |     5916      17097 |   61   798 |         0|       0.66      12.95|
+Info: Routing complete.
+Info: Router1 time 12.95s
+Info: Checksum: 0x0564b543
+
+Info: Critical path report for clock '$glbnet$clk$TRELLIS_IO_IN' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  0.52  0.52 Source dm_ram.mem.0.0_DOA1_TRELLIS_FF_Q_2.Q
+Info:    routing  0.97  1.50 Net keep_ps_LUT4_C_Z[1] (4,16) -> (3,15)
+Info:                          Sink mac.product_MULT18X18D_P9_A3_CCU2C_S1_B1_LUT4_Z.B
+Info:                          Defined in:
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  1.73 Source mac.product_MULT18X18D_P9_A3_CCU2C_S1_B1_LUT4_Z.F
+Info:    routing  1.11  2.85 Net mac.product_MULT18X18D_P9_A3_CCU2C_S1_B1 (3,15) -> (3,14)
+Info:                          Sink mac.product_MULT18X18D_P9_A3_CCU2C_S1$CCU2_COMB1.B
+Info:      logic  0.45  3.29 Source mac.product_MULT18X18D_P9_A3_CCU2C_S1$CCU2_COMB1.FCO
+Info:    routing  0.00  3.29 Net mac.product_MULT18X18D_P9_A3_CCU2C_S1_COUT (3,14) -> (3,14)
+Info:                          Sink mac.product_MULT18X18D_P9_A5_CCU2C_S1$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               recap_int8_mac.sv:12.32-12.103
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  3.36 Source mac.product_MULT18X18D_P9_A5_CCU2C_S1$CCU2_COMB0.FCO
+Info:    routing  0.00  3.36 Net mac.product_MULT18X18D_P9_A5_CCU2C_S1$CCU2_FCI_INT (3,14) -> (3,14)
+Info:                          Sink mac.product_MULT18X18D_P9_A5_CCU2C_S1$CCU2_COMB1.FCI
+Info:      logic  0.00  3.36 Source mac.product_MULT18X18D_P9_A5_CCU2C_S1$CCU2_COMB1.FCO
+Info:    routing  0.00  3.36 Net mac.product_MULT18X18D_P9_A5_CCU2C_S1_COUT (3,14) -> (4,14)
+Info:                          Sink mac.product_MULT18X18D_P9_A7_CCU2C_S1$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               recap_int8_mac.sv:12.32-12.103
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  3.43 Source mac.product_MULT18X18D_P9_A7_CCU2C_S1$CCU2_COMB0.FCO
+Info:    routing  0.00  3.43 Net mac.product_MULT18X18D_P9_A7_CCU2C_S1$CCU2_FCI_INT (4,14) -> (4,14)
+Info:                          Sink mac.product_MULT18X18D_P9_A7_CCU2C_S1$CCU2_COMB1.FCI
+Info:      logic  0.00  3.43 Source mac.product_MULT18X18D_P9_A7_CCU2C_S1$CCU2_COMB1.FCO
+Info:    routing  0.00  3.43 Net mac.product_MULT18X18D_P9_A7_CCU2C_S1_COUT (4,14) -> (4,14)
+Info:                          Sink mac.product_MULT18X18D_P9_A7_CCU2C_S1_COUT_CCU2C_CIN$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               recap_int8_mac.sv:12.32-12.103
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.44  3.88 Source mac.product_MULT18X18D_P9_A7_CCU2C_S1_COUT_CCU2C_CIN$CCU2_COMB0.F
+Info:    routing  1.32  5.19 Net mac.product_MULT18X18D_P9_A7_CCU2C_S1_COUT_CCU2C_CIN_S0 (4,14) -> (5,13)
+Info:                          Sink mac.product_MULT18X18D_P9.A15
+Info:      logic  3.93  9.12 Source mac.product_MULT18X18D_P9.P2
+Info:    routing  1.43  10.55 Net mac.product[2] (5,13) -> (5,12)
+Info:                          Sink bd_ram.mem.0.0_DOA3_LUT4_D_Z_CCU2C_S1$CCU2_COMB0.A
+Info:                          Defined in:
+Info:                               recap_int8_mac.sv:13.24-13.31
+Info:      logic  0.45  11.00 Source bd_ram.mem.0.0_DOA3_LUT4_D_Z_CCU2C_S1$CCU2_COMB0.FCO
+Info:    routing  0.00  11.00 Net bd_ram.mem.0.0_DOA3_LUT4_D_Z_CCU2C_S1$CCU2_FCI_INT (5,12) -> (5,12)
+Info:                          Sink bd_ram.mem.0.0_DOA3_LUT4_D_Z_CCU2C_S1$CCU2_COMB1.FCI
+Info:      logic  0.00  11.00 Source bd_ram.mem.0.0_DOA3_LUT4_D_Z_CCU2C_S1$CCU2_COMB1.FCO
+Info:    routing  0.00  11.00 Net bd_ram.mem.0.0_DOA3_LUT4_D_Z_CCU2C_S1_COUT (5,12) -> (5,12)
+Info:                          Sink bd_ram.mem.0.0_DOA5_LUT4_D_Z_CCU2C_S1$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               recap_int8_mac.sv:14.28-14.103
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  11.07 Source bd_ram.mem.0.0_DOA5_LUT4_D_Z_CCU2C_S1$CCU2_COMB0.FCO
+Info:    routing  0.00  11.07 Net bd_ram.mem.0.0_DOA5_LUT4_D_Z_CCU2C_S1$CCU2_FCI_INT (5,12) -> (5,12)
+Info:                          Sink bd_ram.mem.0.0_DOA5_LUT4_D_Z_CCU2C_S1$CCU2_COMB1.FCI
+Info:      logic  0.00  11.07 Source bd_ram.mem.0.0_DOA5_LUT4_D_Z_CCU2C_S1$CCU2_COMB1.FCO
+Info:    routing  0.00  11.07 Net bd_ram.mem.0.0_DOA5_LUT4_D_Z_CCU2C_S1_COUT (5,12) -> (6,12)
+Info:                          Sink bd_ram.mem.0.0_DOA6_LUT4_D_Z_CCU2C_S0$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               recap_int8_mac.sv:14.28-14.103
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  11.14 Source bd_ram.mem.0.0_DOA6_LUT4_D_Z_CCU2C_S0$CCU2_COMB0.FCO
+Info:    routing  0.00  11.14 Net bd_ram.mem.0.0_DOA6_LUT4_D_Z_CCU2C_S0$CCU2_FCI_INT (6,12) -> (6,12)
+Info:                          Sink bd_ram.mem.0.0_DOA6_LUT4_D_Z_CCU2C_S0$CCU2_COMB1.FCI
+Info:      logic  0.00  11.14 Source bd_ram.mem.0.0_DOA6_LUT4_D_Z_CCU2C_S0$CCU2_COMB1.FCO
+Info:    routing  0.00  11.14 Net bd_ram.mem.0.0_DOA6_LUT4_D_Z_CCU2C_S0_COUT (6,12) -> (6,12)
+Info:                          Sink bd_ram.mem.0.0_DOA9_LUT4_D_Z_CCU2C_S1$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               recap_int8_mac.sv:14.28-14.103
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  11.21 Source bd_ram.mem.0.0_DOA9_LUT4_D_Z_CCU2C_S1$CCU2_COMB0.FCO
+Info:    routing  0.00  11.21 Net bd_ram.mem.0.0_DOA9_LUT4_D_Z_CCU2C_S1$CCU2_FCI_INT (6,12) -> (6,12)
+Info:                          Sink bd_ram.mem.0.0_DOA9_LUT4_D_Z_CCU2C_S1$CCU2_COMB1.FCI
+Info:      logic  0.00  11.21 Source bd_ram.mem.0.0_DOA9_LUT4_D_Z_CCU2C_S1$CCU2_COMB1.FCO
+Info:    routing  0.00  11.21 Net bd_ram.mem.0.0_DOA9_LUT4_D_Z_CCU2C_S1_COUT (6,12) -> (6,12)
+Info:                          Sink bd_ram.mem.0.0_DOA10_LUT4_D_Z_CCU2C_S0$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               recap_int8_mac.sv:14.28-14.103
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  11.28 Source bd_ram.mem.0.0_DOA10_LUT4_D_Z_CCU2C_S0$CCU2_COMB0.FCO
+Info:    routing  0.00  11.28 Net bd_ram.mem.0.0_DOA10_LUT4_D_Z_CCU2C_S0$CCU2_FCI_INT (6,12) -> (6,12)
+Info:                          Sink bd_ram.mem.0.0_DOA10_LUT4_D_Z_CCU2C_S0$CCU2_COMB1.FCI
+Info:      logic  0.00  11.28 Source bd_ram.mem.0.0_DOA10_LUT4_D_Z_CCU2C_S0$CCU2_COMB1.FCO
+Info:    routing  0.00  11.28 Net bd_ram.mem.0.0_DOA10_LUT4_D_Z_CCU2C_S0_COUT (6,12) -> (6,12)
+Info:                          Sink bd_ram.mem.0.0_DOA12_LUT4_D_Z_CCU2C_S0$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               recap_int8_mac.sv:14.28-14.103
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  11.35 Source bd_ram.mem.0.0_DOA12_LUT4_D_Z_CCU2C_S0$CCU2_COMB0.FCO
+Info:    routing  0.00  11.35 Net bd_ram.mem.0.0_DOA12_LUT4_D_Z_CCU2C_S0$CCU2_FCI_INT (6,12) -> (6,12)
+Info:                          Sink bd_ram.mem.0.0_DOA12_LUT4_D_Z_CCU2C_S0$CCU2_COMB1.FCI
+Info:      logic  0.00  11.35 Source bd_ram.mem.0.0_DOA12_LUT4_D_Z_CCU2C_S0$CCU2_COMB1.FCO
+Info:    routing  0.00  11.35 Net bd_ram.mem.0.0_DOA12_LUT4_D_Z_CCU2C_S0_COUT (6,12) -> (7,12)
+Info:                          Sink bd_ram.mem.0.0_DOA15_LUT4_D_Z_CCU2C_S1$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               recap_int8_mac.sv:14.28-14.103
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  11.42 Source bd_ram.mem.0.0_DOA15_LUT4_D_Z_CCU2C_S1$CCU2_COMB0.FCO
+Info:    routing  0.00  11.42 Net bd_ram.mem.0.0_DOA15_LUT4_D_Z_CCU2C_S1$CCU2_FCI_INT (7,12) -> (7,12)
+Info:                          Sink bd_ram.mem.0.0_DOA15_LUT4_D_Z_CCU2C_S1$CCU2_COMB1.FCI
+Info:      logic  0.00  11.42 Source bd_ram.mem.0.0_DOA15_LUT4_D_Z_CCU2C_S1$CCU2_COMB1.FCO
+Info:    routing  0.00  11.42 Net bd_ram.mem.0.0_DOA15_LUT4_D_Z_CCU2C_S1_COUT (7,12) -> (7,12)
+Info:                          Sink bd_ram.mem.0.0_DOA16_LUT4_D_Z_CCU2C_S0$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               recap_int8_mac.sv:14.28-14.103
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  11.49 Source bd_ram.mem.0.0_DOA16_LUT4_D_Z_CCU2C_S0$CCU2_COMB0.FCO
+Info:    routing  0.00  11.49 Net bd_ram.mem.0.0_DOA16_LUT4_D_Z_CCU2C_S0$CCU2_FCI_INT (7,12) -> (7,12)
+Info:                          Sink bd_ram.mem.0.0_DOA16_LUT4_D_Z_CCU2C_S0$CCU2_COMB1.FCI
+Info:      logic  0.00  11.49 Source bd_ram.mem.0.0_DOA16_LUT4_D_Z_CCU2C_S0$CCU2_COMB1.FCO
+Info:    routing  0.00  11.49 Net bd_ram.mem.0.0_DOA16_LUT4_D_Z_CCU2C_S0_COUT (7,12) -> (7,12)
+Info:                          Sink bd_ram.mem.0.0_DOB1_LUT4_D_Z_CCU2C_S1$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               recap_int8_mac.sv:14.28-14.103
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  11.56 Source bd_ram.mem.0.0_DOB1_LUT4_D_Z_CCU2C_S1$CCU2_COMB0.FCO
+Info:    routing  0.00  11.56 Net bd_ram.mem.0.0_DOB1_LUT4_D_Z_CCU2C_S1$CCU2_FCI_INT (7,12) -> (7,12)
+Info:                          Sink bd_ram.mem.0.0_DOB1_LUT4_D_Z_CCU2C_S1$CCU2_COMB1.FCI
+Info:      logic  0.00  11.56 Source bd_ram.mem.0.0_DOB1_LUT4_D_Z_CCU2C_S1$CCU2_COMB1.FCO
+Info:    routing  0.00  11.56 Net bd_ram.mem.0.0_DOB1_LUT4_D_Z_CCU2C_S1_COUT (7,12) -> (7,12)
+Info:                          Sink bd_ram.mem.0.0_DOB2_LUT4_D_Z_CCU2C_S0$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               recap_int8_mac.sv:14.28-14.103
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  11.64 Source bd_ram.mem.0.0_DOB2_LUT4_D_Z_CCU2C_S0$CCU2_COMB0.FCO
+Info:    routing  0.00  11.64 Net bd_ram.mem.0.0_DOB2_LUT4_D_Z_CCU2C_S0$CCU2_FCI_INT (7,12) -> (7,12)
+Info:                          Sink bd_ram.mem.0.0_DOB2_LUT4_D_Z_CCU2C_S0$CCU2_COMB1.FCI
+Info:      logic  0.00  11.64 Source bd_ram.mem.0.0_DOB2_LUT4_D_Z_CCU2C_S0$CCU2_COMB1.FCO
+Info:    routing  0.00  11.64 Net bd_ram.mem.0.0_DOB2_LUT4_D_Z_CCU2C_S0_COUT (7,12) -> (8,12)
+Info:                          Sink bd_ram.mem.0.0_DOB4_LUT4_D_Z_CCU2C_S0$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               recap_int8_mac.sv:14.28-14.103
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  11.71 Source bd_ram.mem.0.0_DOB4_LUT4_D_Z_CCU2C_S0$CCU2_COMB0.FCO
+Info:    routing  0.00  11.71 Net bd_ram.mem.0.0_DOB4_LUT4_D_Z_CCU2C_S0$CCU2_FCI_INT (8,12) -> (8,12)
+Info:                          Sink bd_ram.mem.0.0_DOB4_LUT4_D_Z_CCU2C_S0$CCU2_COMB1.FCI
+Info:      logic  0.00  11.71 Source bd_ram.mem.0.0_DOB4_LUT4_D_Z_CCU2C_S0$CCU2_COMB1.FCO
+Info:    routing  0.00  11.71 Net bd_ram.mem.0.0_DOB4_LUT4_D_Z_CCU2C_S0_COUT (8,12) -> (8,12)
+Info:                          Sink bd_ram.mem.0.0_DOB6_LUT4_D_Z_CCU2C_S0$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               recap_int8_mac.sv:14.28-14.103
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  11.78 Source bd_ram.mem.0.0_DOB6_LUT4_D_Z_CCU2C_S0$CCU2_COMB0.FCO
+Info:    routing  0.00  11.78 Net bd_ram.mem.0.0_DOB6_LUT4_D_Z_CCU2C_S0$CCU2_FCI_INT (8,12) -> (8,12)
+Info:                          Sink bd_ram.mem.0.0_DOB6_LUT4_D_Z_CCU2C_S0$CCU2_COMB1.FCI
+Info:      logic  0.00  11.78 Source bd_ram.mem.0.0_DOB6_LUT4_D_Z_CCU2C_S0$CCU2_COMB1.FCO
+Info:    routing  0.00  11.78 Net bd_ram.mem.0.0_DOB6_LUT4_D_Z_CCU2C_S0_COUT (8,12) -> (8,12)
+Info:                          Sink bd_ram.mem.0.0_DOB8_LUT4_D_Z_CCU2C_S0$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               recap_int8_mac.sv:14.28-14.103
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  11.85 Source bd_ram.mem.0.0_DOB8_LUT4_D_Z_CCU2C_S0$CCU2_COMB0.FCO
+Info:    routing  0.00  11.85 Net bd_ram.mem.0.0_DOB8_LUT4_D_Z_CCU2C_S0$CCU2_FCI_INT (8,12) -> (8,12)
+Info:                          Sink bd_ram.mem.0.0_DOB8_LUT4_D_Z_CCU2C_S0$CCU2_COMB1.FCI
+Info:      logic  0.00  11.85 Source bd_ram.mem.0.0_DOB8_LUT4_D_Z_CCU2C_S0$CCU2_COMB1.FCO
+Info:    routing  0.00  11.85 Net bd_ram.mem.0.0_DOB8_LUT4_D_Z_CCU2C_S0_COUT (8,12) -> (8,12)
+Info:                          Sink bd_ram.mem.0.0_DOB11_LUT4_D_Z_CCU2C_S1$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               recap_int8_mac.sv:14.28-14.103
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  11.92 Source bd_ram.mem.0.0_DOB11_LUT4_D_Z_CCU2C_S1$CCU2_COMB0.FCO
+Info:    routing  0.00  11.92 Net bd_ram.mem.0.0_DOB11_LUT4_D_Z_CCU2C_S1$CCU2_FCI_INT (8,12) -> (8,12)
+Info:                          Sink bd_ram.mem.0.0_DOB11_LUT4_D_Z_CCU2C_S1$CCU2_COMB1.FCI
+Info:      logic  0.00  11.92 Source bd_ram.mem.0.0_DOB11_LUT4_D_Z_CCU2C_S1$CCU2_COMB1.FCO
+Info:    routing  0.00  11.92 Net bd_ram.mem.0.0_DOB11_LUT4_D_Z_CCU2C_S1_COUT (8,12) -> (9,12)
+Info:                          Sink bd_ram.mem.0.0_DOB12_LUT4_D_Z_CCU2C_S0$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               recap_int8_mac.sv:14.28-14.103
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  11.99 Source bd_ram.mem.0.0_DOB12_LUT4_D_Z_CCU2C_S0$CCU2_COMB0.FCO
+Info:    routing  0.00  11.99 Net bd_ram.mem.0.0_DOB12_LUT4_D_Z_CCU2C_S0$CCU2_FCI_INT (9,12) -> (9,12)
+Info:                          Sink bd_ram.mem.0.0_DOB12_LUT4_D_Z_CCU2C_S0$CCU2_COMB1.FCI
+Info:      logic  0.40  12.39 Source bd_ram.mem.0.0_DOB12_LUT4_D_Z_CCU2C_S0$CCU2_COMB1.F
+Info:    routing  0.62  13.02 Net bd_ram.mem.0.0_DOB12_LUT4_D_Z_CCU2C_S0_S1[1] (9,12) -> (9,12)
+Info:                          Sink bd_ram.mem.0.0_DOB12_LUT4_D_Z_CCU2C_S0_S1_LUT4_C_D_LUT4_D_Z_TRELLIS_FF_CE_Q_LUT4_C_1_Z_LUT4_Z_1.C
+Info:                          Defined in:
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  13.25 Source bd_ram.mem.0.0_DOB12_LUT4_D_Z_CCU2C_S0_S1_LUT4_C_D_LUT4_D_Z_TRELLIS_FF_CE_Q_LUT4_C_1_Z_LUT4_Z_1.F
+Info:    routing  0.43  13.68 Net bd_ram.mem.0.0_DOB12_LUT4_D_Z_CCU2C_S0_S1_LUT4_C_D_LUT4_D_Z_TRELLIS_FF_CE_Q_LUT4_C_1_Z[1] (9,12) -> (9,12)
+Info:                          Sink bd_ram.mem.0.0_DOB12_LUT4_D_Z_CCU2C_S0_S1_LUT4_C_D_LUT4_D_Z_TRELLIS_FF_CE_Q_LUT4_C_1_Z_LUT4_D.C
+Info:                          Defined in:
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  13.92 Source bd_ram.mem.0.0_DOB12_LUT4_D_Z_CCU2C_S0_S1_LUT4_C_D_LUT4_D_Z_TRELLIS_FF_CE_Q_LUT4_C_1_Z_LUT4_D.F
+Info:    routing  1.09  15.01 Net bd_ram.mem.0.0_DOB12_LUT4_D_Z_CCU2C_S0_S1_LUT4_C_D_LUT4_D_Z_TRELLIS_FF_CE_Q_LUT4_C_1_Z_LUT4_D_Z (9,12) -> (9,6)
+Info:                          Sink mem_write_LUT4_Z_D_LUT4_D_B_LUT4_Z_B_LUT4_B_Z_TRELLIS_FF_DI_Q_PFUMX_Z_C0_LUT4_Z_C_LUT4_D_1_Z_LUT4_Z_D_LUT4_A_Z_LUT4_Z_2_D_LUT4_C_A_LUT4_B_Z_PFUMX_BLUT_Z_TRELLIS_FF_DI_Q_LUT4_C_Z_LUT4_D_Z_TRELLIS_FF_DI_Q_TRELLIS_FF_Q_DI_LUT4_Z_D_CCU2C_S1_CIN_CCU2C_COUT_S0_CCU2C_S1_S0_TRELLIS_FF_DI_Q_CCU2C_S0_S1_CCU2C_S0_S1_CCU2C_S1_B1_TRELLIS_FF_Q.CE
+Info:      setup  0.00  15.01 Source mem_write_LUT4_Z_D_LUT4_D_B_LUT4_Z_B_LUT4_B_Z_TRELLIS_FF_DI_Q_PFUMX_Z_C0_LUT4_Z_C_LUT4_D_1_Z_LUT4_Z_D_LUT4_A_Z_LUT4_Z_2_D_LUT4_C_A_LUT4_B_Z_PFUMX_BLUT_Z_TRELLIS_FF_DI_Q_LUT4_C_Z_LUT4_D_Z_TRELLIS_FF_DI_Q_TRELLIS_FF_Q_DI_LUT4_Z_D_CCU2C_S1_CIN_CCU2C_COUT_S0_CCU2C_S1_S0_TRELLIS_FF_DI_Q_CCU2C_S0_S1_CCU2C_S0_S1_CCU2C_S1_B1_TRELLIS_FF_Q.CE
+Info: 8.04 ns logic, 6.97 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge $glbnet$clk$TRELLIS_IO_IN':
+Info:       type curr  total name
+Info:     source  0.00  0.00 Source load_sel[0]$tr_io.O
+Info:    routing  4.18  4.18 Net load_sel[0]$TRELLIS_IO_IN (72,17) -> (2,16)
+Info:                          Sink load_valid_LUT4_B_3.D
+Info:                          Defined in:
+Info:                               recap_tile_dwpw.sv:18.22-18.30
+Info:      logic  0.24  4.42 Source load_valid_LUT4_B_3.F
+Info:    routing  0.64  5.05 Net load_valid_LUT4_B_3_Z[4] (2,16) -> (3,16)
+Info:                          Sink load_valid_LUT4_B_3_Z_LUT4_D.D
+Info:                          Defined in:
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  5.29 Source load_valid_LUT4_B_3_Z_LUT4_D.F
+Info:    routing  1.28  6.57 Net load_valid_LUT4_B_3_Z_LUT4_D_Z[1] (3,16) -> (15,16)
+Info:                          Sink load_valid_LUT4_B_3_Z_LUT4_D_Z_LUT4_D.D
+Info:                          Defined in:
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  6.80 Source load_valid_LUT4_B_3_Z_LUT4_D_Z_LUT4_D.F
+Info:    routing  2.39  9.20 Net load_valid_LUT4_B_3_Z_LUT4_D_Z_LUT4_D_Z (15,16) -> (39,10)
+Info:                          Sink dw_ozp_TRELLIS_FF_Q_3.CE
+Info:      setup  0.00  9.20 Source dw_ozp_TRELLIS_FF_Q_3.CE
+Info: 0.71 ns logic, 8.49 ns routing
+
+Info: Critical path report for cross-domain path 'posedge $glbnet$clk$TRELLIS_IO_IN' -> '<async>':
+Info:       type curr  total name
+Info:   clk-to-q  0.52  0.52 Source ckpt.flags_of[0]_TRELLIS_FF_Q_DI_CCU2C_A1_S1_CCU2C_S1_S0_LUT4_C_Z_TRELLIS_FF_DI_Q_TRELLIS_FF_Q.Q
+Info:    routing  0.72  1.24 Net mem_addr_LUT4_Z_D_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_S1[0] (29,8) -> (27,8)
+Info:                          Sink rst_n_LUT4_C_D_TRELLIS_FF_CE_Q_TRELLIS_FF_Q_1_DI_LUT4_Z_C_TRELLIS_FF_Q_DI_LUT4_Z_D_LUT4_Z_D_LUT4_Z_C_LUT4_Z_D_LUT4_Z.C
+Info:                          Defined in:
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  1.48 Source rst_n_LUT4_C_D_TRELLIS_FF_CE_Q_TRELLIS_FF_Q_1_DI_LUT4_Z_C_TRELLIS_FF_Q_DI_LUT4_Z_D_LUT4_Z_D_LUT4_Z_C_LUT4_Z_D_LUT4_Z.F
+Info:    routing  0.63  2.11 Net rst_n_LUT4_C_D_TRELLIS_FF_CE_Q_TRELLIS_FF_Q_1_DI_LUT4_Z_C_TRELLIS_FF_Q_DI_LUT4_Z_D_LUT4_Z_D_LUT4_Z_C_LUT4_Z_D[1] (27,8) -> (27,8)
+Info:                          Sink rst_n_LUT4_C_D_TRELLIS_FF_CE_Q_TRELLIS_FF_Q_1_DI_LUT4_Z_C_TRELLIS_FF_Q_DI_LUT4_Z_D_LUT4_Z_D_LUT4_Z_C_LUT4_Z.D
+Info:                          Defined in:
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  2.35 Source rst_n_LUT4_C_D_TRELLIS_FF_CE_Q_TRELLIS_FF_Q_1_DI_LUT4_Z_C_TRELLIS_FF_Q_DI_LUT4_Z_D_LUT4_Z_D_LUT4_Z_C_LUT4_Z.F
+Info:    routing  0.69  3.04 Net rst_n_LUT4_C_D_TRELLIS_FF_CE_Q_TRELLIS_FF_Q_1_DI_LUT4_Z_C_TRELLIS_FF_Q_DI_LUT4_Z_D_LUT4_Z_D_LUT4_Z_B[1] (27,8) -> (27,7)
+Info:                          Sink rst_n_LUT4_C_D_TRELLIS_FF_CE_Q_TRELLIS_FF_Q_1_DI_LUT4_Z_C_TRELLIS_FF_Q_DI_LUT4_Z_D_LUT4_Z_D_LUT4_Z_C_LUT4_D.D
+Info:                          Defined in:
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  3.27 Source rst_n_LUT4_C_D_TRELLIS_FF_CE_Q_TRELLIS_FF_Q_1_DI_LUT4_Z_C_TRELLIS_FF_Q_DI_LUT4_Z_D_LUT4_Z_D_LUT4_Z_C_LUT4_D.F
+Info:    routing  0.43  3.70 Net rst_n_LUT4_C_D_TRELLIS_FF_CE_Q_TRELLIS_FF_Q_1_DI_LUT4_Z_C_TRELLIS_FF_Q_DI_LUT4_Z_D_LUT4_Z_D_LUT4_Z_C_LUT4_D_Z[0] (27,7) -> (27,7)
+Info:                          Sink ckpt.flags_of[0]_TRELLIS_FF_Q_DI_CCU2C_A1_S1_CCU2C_S1_CIN_CCU2C_COUT_S1_LUT4_C_Z_LUT4_C_Z_LUT4_D_Z_LUT4_Z_2_B_LUT4_D_Z_LUT4_Z_D_LUT4_Z.C
+Info:                          Defined in:
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  3.94 Source ckpt.flags_of[0]_TRELLIS_FF_Q_DI_CCU2C_A1_S1_CCU2C_S1_CIN_CCU2C_COUT_S1_LUT4_C_Z_LUT4_C_Z_LUT4_D_Z_LUT4_Z_2_B_LUT4_D_Z_LUT4_Z_D_LUT4_Z.F
+Info:    routing  0.72  4.66 Net ckpt.flags_of[0]_TRELLIS_FF_Q_DI_CCU2C_A1_S1_CCU2C_S1_CIN_CCU2C_COUT_S1_LUT4_C_Z_LUT4_C_Z_LUT4_D_Z_LUT4_Z_2_B_LUT4_D_Z_LUT4_Z_D[3] (27,7) -> (24,7)
+Info:                          Sink ckpt.flags_of[0]_TRELLIS_FF_Q_DI_CCU2C_A1_S1_CCU2C_S1_CIN_CCU2C_COUT_S1_LUT4_C_Z_LUT4_C_Z_LUT4_D_Z_LUT4_Z_2_B_LUT4_D_Z_LUT4_Z_D_LUT4_D_Z_LUT4_Z.D
+Info:                          Defined in:
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  4.89 Source ckpt.flags_of[0]_TRELLIS_FF_Q_DI_CCU2C_A1_S1_CCU2C_S1_CIN_CCU2C_COUT_S1_LUT4_C_Z_LUT4_C_Z_LUT4_D_Z_LUT4_Z_2_B_LUT4_D_Z_LUT4_Z_D_LUT4_D_Z_LUT4_Z.F
+Info:    routing  0.72  5.61 Net ckpt.flags_of[0]_TRELLIS_FF_Q_DI_CCU2C_A1_S1_CCU2C_S1_CIN_CCU2C_COUT_S1_LUT4_C_Z_LUT4_C_Z_LUT4_D_Z_LUT4_Z_2_B_LUT4_D_Z_LUT4_Z_D_LUT4_D_Z[2] (24,7) -> (23,8)
+Info:                          Sink mem_write_LUT4_Z_D_LUT4_D_B_LUT4_Z_B_LUT4_B_Z_TRELLIS_FF_DI_Q_PFUMX_Z_BLUT_LUT4_Z_A_TRELLIS_FF_Q_DI_CCU2C_S0_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_S1_TRELLIS_FF_DI_Q_LUT4_B_1_Z_LUT4_Z.D
+Info:                          Defined in:
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  5.85 Source mem_write_LUT4_Z_D_LUT4_D_B_LUT4_Z_B_LUT4_B_Z_TRELLIS_FF_DI_Q_PFUMX_Z_BLUT_LUT4_Z_A_TRELLIS_FF_Q_DI_CCU2C_S0_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_S1_TRELLIS_FF_DI_Q_LUT4_B_1_Z_LUT4_Z.F
+Info:    routing  0.42  6.27 Net mem_write_LUT4_Z_D_LUT4_D_B_LUT4_Z_B_LUT4_B_Z_TRELLIS_FF_DI_Q_PFUMX_Z_BLUT_LUT4_Z_A_TRELLIS_FF_Q_DI_CCU2C_S0_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_S1_TRELLIS_FF_DI_Q_LUT4_B_1_Z[3] (23,8) -> (23,8)
+Info:                          Sink mem_write_LUT4_Z_D_LUT4_D_B_LUT4_Z_B_LUT4_B_Z_TRELLIS_FF_DI_Q_LUT4_Z_2_C_LUT4_D_1_Z_LUT4_Z_2_D_LUT4_B_Z_LUT4_D_B_LUT4_A_Z_LUT4_Z_B_LUT4_D_B_LUT4_A_Z_LUT4_D_Z_PFUMX_Z_ALUT_LUT4_Z.D
+Info:                          Defined in:
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  6.51 Source mem_write_LUT4_Z_D_LUT4_D_B_LUT4_Z_B_LUT4_B_Z_TRELLIS_FF_DI_Q_LUT4_Z_2_C_LUT4_D_1_Z_LUT4_Z_2_D_LUT4_B_Z_LUT4_D_B_LUT4_A_Z_LUT4_Z_B_LUT4_D_B_LUT4_A_Z_LUT4_D_Z_PFUMX_Z_ALUT_LUT4_Z.F
+Info:    routing  0.00  6.51 Net mem_write_LUT4_Z_D_LUT4_D_B_LUT4_Z_B_LUT4_B_Z_TRELLIS_FF_DI_Q_LUT4_Z_2_C_LUT4_D_1_Z_LUT4_Z_2_D_LUT4_B_Z_LUT4_D_B_LUT4_A_Z_LUT4_Z_B_LUT4_D_B_LUT4_A_Z_LUT4_D_Z_PFUMX_Z_ALUT (23,8) -> (23,8)
+Info:                          Sink mem_write_LUT4_Z_D_LUT4_D_B_LUT4_Z_B_LUT4_B_Z_TRELLIS_FF_DI_Q_LUT4_Z_2_C_LUT4_D_1_Z_LUT4_Z_2_D_LUT4_B_Z_LUT4_D_B_LUT4_A_Z_LUT4_Z_B_LUT4_D_B_LUT4_A_Z_LUT4_D_Z_PFUMX_Z_BLUT_LUT4_Z.F1
+Info:                          Defined in:
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/cells_map_trellis.v:133.22-133.24
+Info:      logic  0.17  6.67 Source mem_write_LUT4_Z_D_LUT4_D_B_LUT4_Z_B_LUT4_B_Z_TRELLIS_FF_DI_Q_LUT4_Z_2_C_LUT4_D_1_Z_LUT4_Z_2_D_LUT4_B_Z_LUT4_D_B_LUT4_A_Z_LUT4_Z_B_LUT4_D_B_LUT4_A_Z_LUT4_D_Z_PFUMX_Z_BLUT_LUT4_Z.OFX
+Info:    routing  1.18  7.85 Net mem_write_LUT4_Z_D_LUT4_D_B_LUT4_Z_B_LUT4_B_Z_TRELLIS_FF_DI_Q_LUT4_Z_2_C_LUT4_D_1_Z_LUT4_Z_2_D_LUT4_B_Z_LUT4_D_B_LUT4_A_Z_LUT4_Z_B_LUT4_D_B_LUT4_A_Z_LUT4_D_Z[3] (23,8) -> (26,9)
+Info:                          Sink mem_wdata_LUT4_Z_2_D_LUT4_Z.D
+Info:                          Defined in:
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  8.09 Source mem_wdata_LUT4_Z_2_D_LUT4_Z.F
+Info:    routing  1.89  9.97 Net mem_wdata_LUT4_Z_2_D[3] (26,9) -> (28,15)
+Info:                          Sink mem_wdata_LUT4_Z_2.D
+Info:                          Defined in:
+Info:                               <OSS_CAD>\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  10.21 Source mem_wdata_LUT4_Z_2.F
+Info:    routing  3.86  14.07 Net mem_wdata[5]$TRELLIS_IO_OUT (28,15) -> (72,29)
+Info:                          Sink mem_wdata[5]$tr_io.I
+Info:                          Defined in:
+Info:                               recap_tile_dwpw.sv:21.23-21.32
+Info: 2.81 ns logic, 11.26 ns routing
+
+Info: Max frequency for clock '$glbnet$clk$TRELLIS_IO_IN': 66.63 MHz (PASS at 50.00 MHz)
+
+Info: Max delay <async>                           -> posedge $glbnet$clk$TRELLIS_IO_IN: 9.20 ns
+Info: Max delay posedge $glbnet$clk$TRELLIS_IO_IN -> <async>                          : 14.07 ns
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 8 endpoint(s)
+Info:          + represents [1,8) endpoint(s)
+Info: [  4991,   5695) |*****+
+Info: [  5695,   6399) |**+
+Info: [  6399,   7103) |*****+
+Info: [  7103,   7807) |****+
+Info: [  7807,   8511) |****+
+Info: [  8511,   9215) |**+
+Info: [  9215,   9919) |*****+
+Info: [  9919,  10623) |********************+
+Info: [ 10623,  11327) |************+
+Info: [ 11327,  12031) |*********************+
+Info: [ 12031,  12735) |************************************************************ 
+Info: [ 12735,  13439) |******************************+
+Info: [ 13439,  14143) |*********************************+
+Info: [ 14143,  14847) |************************+
+Info: [ 14847,  15551) |************+
+Info: [ 15551,  16255) |*********************+
+Info: [ 16255,  16959) |****************+
+Info: [ 16959,  17663) |**********************************+
+Info: [ 17663,  18367) |********************************+
+Info: [ 18367,  19071) |***********************************+
+
+Info: Program finished normally.

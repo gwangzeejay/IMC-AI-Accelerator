@@ -1,0 +1,28 @@
+{
+  "status": "PASS_ALL_MUTANTS_DETECTED",
+  "detected": {
+    "marker_before_payload": "unexpected write case 0 (model): W 0 165",
+    "overwrite_active_slot": "unexpected write case 0 (model): W 512 0",
+    "oldest_generation_wins": "FATAL: tb_tile.sv:128: expected error absent, case 12",
+    "payload_crc_ignored": "unexpected write case 9 (model): W 0 0",
+    "header_crc_ignored": "unexpected write case 7 (model): W 0 0",
+    "identity_ignored": "unexpected write case 13 (model): W 512 0",
+    "bank_never_flips": "FATAL: tb_tile.sv:41: bad request case 16 addr 636 data xxxxxxxx",
+    "boot_skips_frontier": "case 2 (model): P 2206 0 1025 0 0 0",
+    "resume_one_chunk_late": "FATAL: tb_tile.sv:125: tile error case 20",
+    "restored_ps_dropped": "unexpected write case 0 (model): W 252 100",
+    "durable_z_recomputed": "DW recomputed although Z was durable case 20 (model): P 19965 1 3604 2304 2272 0",
+    "rounding_nudge_missing": "FATAL: tb_requant.sv:23: mismatch 113 vs 114 err 0 0"
+  },
+  "missed": [],
+  "source_sha256": {
+    "04_RTL/g10/recap_ram.sv": "2029261c2277bbb079ed3f223bcd92e017f37e0d619c292d514e90387f5461ed",
+    "04_RTL/g10/recap_requantize_pipe.sv": "04e2525b4a374786ad8d1b461a8c6dd474ab4c60341cac3d667edba854d6a24b",
+    "04_RTL/g10/recap_checkpoint_ctrl_ram.sv": "01e08a908a033bef4bee85e671ad9198f536e1ebf3c23854d8a3ed478fa25909",
+    "04_RTL/g10/recap_tile_dwpw.sv": "9a201d0650fd9eb631e5f6dbef1c4ca8518a85dc37fe91077587a6950beeabdd",
+    "04_RTL/g4/recap_int8_mac.sv": "ed1474f01b3a557c3e44d338085b6ff17ec95873d0170faf6feb143ad1ca216b",
+    "09_Simulation/g10/tb_tile.sv": "4ebd64eee2e2318af8c4c007c8c79ea1f20213eb289541ca15e0757eda63a191",
+    "09_Simulation/g10/tb_requant.sv": "4cb455098d10785bbd99139a64537460c806264d780039c9e564dd7faafa6d49",
+    "09_Simulation/g10/tile_check.py": "fc7a9d08049175561995a003e59e70f363b30be90f0d401f7a420e140a5408c2"
+  }
+}

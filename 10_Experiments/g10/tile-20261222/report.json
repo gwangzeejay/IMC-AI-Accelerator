@@ -1,0 +1,169 @@
+{
+  "status": "PASS_G10_TILE_RTL",
+  "quick": false,
+  "cases": 5310,
+  "suites": {
+    "policy_matrix": {
+      "cases": 32,
+      "rejected_as_expected": 0,
+      "losses": 0,
+      "writes": 95328,
+      "commits": 320,
+      "cycles": 901515
+    },
+    "directed_nvm": {
+      "cases": 32,
+      "rejected_as_expected": 6,
+      "losses": 0,
+      "writes": 15027,
+      "commits": 55,
+      "cycles": 198870
+    },
+    "every_write_cut": {
+      "cases": 3108,
+      "rejected_as_expected": 0,
+      "losses": 3098,
+      "writes": 5350872,
+      "commits": 18636,
+      "cycles": 56022172
+    },
+    "cycle_cut": {
+      "cases": 720,
+      "rejected_as_expected": 0,
+      "losses": 719,
+      "writes": 443002,
+      "commits": 1958,
+      "cycles": 9560218
+    },
+    "double_cut": {
+      "cases": 720,
+      "rejected_as_expected": 0,
+      "losses": 1112,
+      "writes": 526971,
+      "commits": 2287,
+      "cycles": 12932641
+    },
+    "random_tensors": {
+      "cases": 96,
+      "rejected_as_expected": 0,
+      "losses": 48,
+      "writes": 162758,
+      "commits": 541,
+      "cycles": 1888909
+    },
+    "full_layer": {
+      "cases": 300,
+      "rejected_as_expected": 0,
+      "losses": 0,
+      "writes": 47400,
+      "commits": 300,
+      "cycles": 2239200
+    },
+    "directed_config": {
+      "cases": 2,
+      "rejected_as_expected": 2,
+      "losses": 0,
+      "writes": 0,
+      "commits": 0,
+      "cycles": 0
+    },
+    "full_layer_one_loss": {
+      "cases": 300,
+      "rejected_as_expected": 0,
+      "losses": 299,
+      "writes": 477644,
+      "commits": 1627,
+      "cycles": 5082314
+    }
+  },
+  "executed_losses": 5276,
+  "checked_nvm_writes": 7119002,
+  "requant": {
+    "compared": 1749923,
+    "error_cases": 372260
+  },
+  "full_layer": {
+    "tiles": 300,
+    "outputs": 8000,
+    "outputs_covered": 8000
+  },
+  "fault_free": {
+    "z0ps0_ci16": {
+      "cycles": 8135,
+      "losses": 0,
+      "acks": 1183,
+      "writes": 158,
+      "commits": 1,
+      "dw_macs": 1152,
+      "pw_macs": 2048,
+      "blocked": 0
+    },
+    "z0ps1_ci16": {
+      "cycles": 11141,
+      "losses": 0,
+      "acks": 1942,
+      "writes": 917,
+      "commits": 4,
+      "dw_macs": 1152,
+      "pw_macs": 2048,
+      "blocked": 0
+    },
+    "z1ps0_ci16": {
+      "cycles": 9137,
+      "losses": 0,
+      "acks": 1436,
+      "writes": 411,
+      "commits": 2,
+      "dw_macs": 1152,
+      "pw_macs": 2048,
+      "blocked": 0
+    },
+    "z1ps1_ci16": {
+      "cycles": 13679,
+      "losses": 0,
+      "acks": 2579,
+      "writes": 1554,
+      "commits": 5,
+      "dw_macs": 1152,
+      "pw_macs": 2048,
+      "blocked": 0
+    },
+    "z0ps0_ci64": {
+      "cycles": 7463,
+      "losses": 0,
+      "acks": 1183,
+      "writes": 158,
+      "commits": 1,
+      "dw_macs": 1152,
+      "pw_macs": 2048,
+      "blocked": 0
+    },
+    "z1ps0_ci64": {
+      "cycles": 8465,
+      "losses": 0,
+      "acks": 1436,
+      "writes": 411,
+      "commits": 2,
+      "dw_macs": 1152,
+      "pw_macs": 2048,
+      "blocked": 0
+    }
+  },
+  "scope": "One 1x2xCO16 CI64 tile, scalar MAC, byte NVM model with atomic marker and persistence ACK. Finite tests, not a formal proof; no CIM macro, energy or silicon result.",
+  "elapsed_s": 482.1,
+  "source_sha256": {
+    "04_RTL/g10/recap_ram.sv": "2029261c2277bbb079ed3f223bcd92e017f37e0d619c292d514e90387f5461ed",
+    "04_RTL/g10/recap_requantize_pipe.sv": "04e2525b4a374786ad8d1b461a8c6dd474ab4c60341cac3d667edba854d6a24b",
+    "04_RTL/g10/recap_checkpoint_ctrl_ram.sv": "01e08a908a033bef4bee85e671ad9198f536e1ebf3c23854d8a3ed478fa25909",
+    "04_RTL/g10/recap_tile_dwpw.sv": "9a201d0650fd9eb631e5f6dbef1c4ca8518a85dc37fe91077587a6950beeabdd",
+    "04_RTL/g4/recap_int8_mac.sv": "ed1474f01b3a557c3e44d338085b6ff17ec95873d0170faf6feb143ad1ca216b",
+    "09_Simulation/g10/tb_tile.sv": "4ebd64eee2e2318af8c4c007c8c79ea1f20213eb289541ca15e0757eda63a191",
+    "09_Simulation/g10/tb_requant.sv": "4cb455098d10785bbd99139a64537460c806264d780039c9e564dd7faafa6d49",
+    "09_Simulation/g10/tile_check.py": "fc7a9d08049175561995a003e59e70f363b30be90f0d401f7a420e140a5408c2",
+    "10_Experiments/verify_g10_tile.py": "0022f806031657d8b9f1e11120cf296e667d22d710e544eff485a5f3c87be900"
+  },
+  "tool_sha256": {
+    "iverilog": "02970a5910de6309b62295398f1e2a04a9f7b7e7b8a14425a56cec8074eb5dc0",
+    "vvp": "bb6f29eba18f61b693ec6003aada8cc344953f9e7b0e9be12d9bb317b50dbc46"
+  }
+}

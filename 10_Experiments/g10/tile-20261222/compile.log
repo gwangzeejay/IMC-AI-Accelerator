@@ -1,0 +1,13 @@
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module recap_checkpoint_ctrl_ram declared here: recap_checkpoint_ctrl_ram.sv:7
+       :   -- module recap_int8_mac declared here: recap_int8_mac.sv:2
+       :   -- module recap_ram declared here: recap_ram.sv:3
+       :   -- module recap_requantize_pipe declared here: recap_requantize_pipe.sv:3
+       :   -- module recap_tile_dwpw declared here: recap_tile_dwpw.sv:13
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module recap_requantize declared here: recap_requantize.sv:2
+       :   -- module recap_requantize_pipe declared here: recap_requantize_pipe.sv:3

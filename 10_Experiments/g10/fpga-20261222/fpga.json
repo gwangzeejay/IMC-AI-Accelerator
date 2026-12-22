@@ -1,0 +1,70 @@
+{
+  "status": "PASS_ECP5_PLACE_AND_ROUTE",
+  "target": {
+    "device": "LFE5U-25F",
+    "package": "CABGA381",
+    "speed_grade": 6,
+    "target_mhz": 50
+  },
+  "fmax_mhz_by_seed": {
+    "1": 64.77,
+    "2": 64.88,
+    "3": 66.63
+  },
+  "yosys_cells": {
+    "$scopeinfo": 18,
+    "CCU2C": 528,
+    "DP16KD": 7,
+    "L6MUX21": 6,
+    "LUT4": 2372,
+    "MULT18X18D": 6,
+    "PFUMX": 264,
+    "TRELLIS_DPR16X4": 74,
+    "TRELLIS_FF": 1431
+  },
+  "utilization": {
+    "DCCA": {
+      "available": 56,
+      "used": 1
+    },
+    "DP16KD": {
+      "available": 56,
+      "used": 7
+    },
+    "MULT18X18D": {
+      "available": 28,
+      "used": 6
+    },
+    "TRELLIS_COMB": {
+      "available": 24288,
+      "used": 4108
+    },
+    "TRELLIS_FF": {
+      "available": 24288,
+      "used": 1431
+    },
+    "TRELLIS_IO": {
+      "available": 197,
+      "used": 118
+    },
+    "TRELLIS_RAMW": {
+      "available": 3036,
+      "used": 74
+    }
+  },
+  "area_mm2": null,
+  "power_w": null,
+  "board_tested": false,
+  "scope": "Full-size 1x2xCO16 CI64 tile, SLOT 512; auto-placed pins, no I/O timing. Tool estimate only.",
+  "source_sha256": {
+    "04_RTL/g10/recap_checkpoint_ctrl_ram.sv": "01e08a908a033bef4bee85e671ad9198f536e1ebf3c23854d8a3ed478fa25909",
+    "04_RTL/g10/recap_ram.sv": "2029261c2277bbb079ed3f223bcd92e017f37e0d619c292d514e90387f5461ed",
+    "04_RTL/g10/recap_requantize_pipe.sv": "04e2525b4a374786ad8d1b461a8c6dd474ab4c60341cac3d667edba854d6a24b",
+    "04_RTL/g10/recap_tile_dwpw.sv": "9a201d0650fd9eb631e5f6dbef1c4ca8518a85dc37fe91077587a6950beeabdd",
+    "04_RTL/g4/recap_int8_mac.sv": "ed1474f01b3a557c3e44d338085b6ff17ec95873d0170faf6feb143ad1ca216b"
+  },
+  "tool_sha256": {
+    "yosys": "c5e15f3fbb122dbea30a0b7d5bfb2dc2ec726d3e3d86068f7cbb46c2190da062",
+    "nextpnr_ecp5": "20db22f99bba1bfbca6670d8794b7c8430223343edb7060445bbbf88df2478c9"
+  }
+}
