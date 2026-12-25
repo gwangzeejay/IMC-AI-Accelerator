@@ -22,6 +22,10 @@ Tests bao gồm G2, G3, G4 Python codec, G5, G6 và G8. Đây không phải toà
 fault campaign G2–G6 hay Icarus campaign G4. `check_project.py` audit nguyên
 bằng chứng G2–G6 và G8 hiện hành; mặc định không ghi lại report cũ.
 
+Bản tải từ GitHub thiếu ảnh COCO, file `.vvp` và dữ liệu `tmp` (không công khai).
+Khi đó lệnh trả `PASS_PUBLISHED_FILES_ONLY` kèm danh sách file chưa kiểm; mọi file
+có mặt vẫn phải đúng hash. Thêm `--strict` để coi file thiếu là lỗi.
+
 Có thể chỉ kiểm G8 unit tests hoặc chỉ hash legacy:
 
 ```powershell

@@ -1,5 +1,6 @@
 """Read-only independent audit of G8 hashes, pairing and raw-row aggregates."""
 import argparse
+import fnmatch
 import hashlib
 import json
 import math
@@ -13,20 +14,39 @@ def sha(path):
         for b in iter(lambda:f.read(1024*1024),b''):h.update(b)
     return h.hexdigest()
 
+# Hashed files that the public repository deliberately omits (see .gitignore).
+UNPUBLISHED=(
+    '10_Experiments/g4/build/*.vvp',
+    '05_Model_Training/reference_vww/coco_subset/*.jpg',
+    '05_Model_Training/g8_vww/*.jpg',
+    'tmp/g4_tools/source_manifest.json',
+    'tmp/g6_sources/pos16_power_relative.h5',
+)
+
+def verify(name,digest,absent=None,label='Hash mismatch: '):
+    """Check one file. Only an absent UNPUBLISHED file may be skipped, and only
+    when the caller passes a set to record it in. Returns True if hashed."""
+    path=ROOT/name
+    if not path.exists():
+        if absent is None or not any(fnmatch.fnmatchcase(name,p) for p in UNPUBLISHED):
+            raise AssertionError('Missing file: '+name)
+        absent.add(name);return False
+    if sha(path)!=digest:raise AssertionError(label+name)
+    return True
+
 def close(a,b):
     if a is None or b is None:
         if a is not b:raise AssertionError((a,b))
     elif not math.isclose(a,b,rel_tol=1e-10,abs_tol=1e-13):raise AssertionError((a,b))
 
-def audit(run_id):
+def audit(run_id,absent=None):
     out=ROOT/'10_Experiments/g8'/run_id
     if not (out/'manifest.json').exists():raise ValueError('Incomplete/aborted run has no final manifest')
     manifest=json.loads((out/'manifest.json').read_text());count=0
     frozen=json.loads((out/'freeze.json').read_text())
     for hashes in (manifest['sha256'],frozen['source_sha256'],frozen['input_sha256'],frozen['legacy']['manifest_sha256']):
         for name,digest in hashes.items():
-            if sha(ROOT/name)!=digest:raise AssertionError('Hash mismatch: '+name)
-            count+=1
+            count+=verify(name,digest,absent)
     p=json.loads((out/'protocol.json').read_text());result=json.loads((out/'results.json').read_text())
     scenarios=json.loads((out/'scenarios.json').read_text());lookup={s['id']:s for s in scenarios}
     if len(lookup)!=len(scenarios):raise AssertionError('duplicate source IDs')
